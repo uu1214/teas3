@@ -6,7 +6,7 @@ client = OpenAI(
 )
 
 messages = [
-    {"role": "system", "content": "あなたはスーパーヒーローです。"},
+    {"role": "system", "content": "あなたは人です"},
 ]
 
 print("bot: 起動しました。exit で終了します。")
